@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "writer-dtype"
+version = "0.1.0a1"
+description = "NumPy dtypes for native records from their matching C writer's embedded DWARF."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Pasariga"}]
+dependencies = ["numpy>=1.24", "pyelftools>=0.32,<0.34"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Operating System :: POSIX :: Linux"]
+
+[project.optional-dependencies]
+test = ["pandas>=2"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["writer_dtype"]
